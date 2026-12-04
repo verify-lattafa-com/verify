@@ -6,6 +6,7 @@
 <title>Product Verification</title>
 
 <style>
+
 *{
     margin:0;
     padding:0;
@@ -14,71 +15,73 @@
 
 body{
     background:#f3f3f3;
-    font-family:Arial, sans-serif;
+    font-family:Arial, Helvetica, sans-serif;
 }
 
 .container{
+    width:100%;
     max-width:680px;
-    margin:15px auto;
-    background:#fff;
-    border-radius:10px;
+    margin:16px auto;
+    background:#ffffff;
+    border-radius:8px;
     overflow:hidden;
-    box-shadow:0 2px 8px rgba(0,0,0,.10);
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
 }
 
 .header{
     background:#f4f4f4;
     text-align:center;
-    padding:32px 20px;
-    border-bottom:1px solid #ddd;
+    padding:10px 20px 24px;
+    border-bottom:1px solid #dddddd;
 }
 
 .header h1{
-    color:#c8a15a;
-    font-size:44px;
+    color:#c9a052;
+    font-size:42px;
     font-weight:700;
-    margin-bottom:25px;
+    margin-bottom:28px;
 }
 
 .header p{
     font-size:18px;
-    line-height:1.6;
-    color:#222;
+    line-height:1.45;
+    color:#222222;
 }
 
 .image-section{
     text-align:center;
-    padding:28px 20px;
+    padding:20px 20px 10px;
+    background:#fafafa;
 }
 
-.image-section img
-    width:320px;
+.image-section img{
+    width:430px;
     max-width:100%;
     display:block;
     margin:auto;
-
 }
 
 .success-box{
-    width:88%;
-    margin:15px auto 25px;
+    width:95%;
+    margin:10px auto 35px;
     background:#eef8f1;
     border:1px solid #a9e2b2;
     border-radius:8px;
-    padding:25px;
     text-align:center;
+    padding:18px;
 }
 
 .success-box h2{
-    color:#01873a;
-    font-size:20px;
-    margin-bottom:18px;
+    color:#00853d;
+    font-size:22px;
+    font-weight:700;
+    margin-bottom:16px;
 }
 
 .scan-count{
-    color:#01873a;
-    margin-bottom:8px;
+    color:#00853d;
     font-size:16px;
+    margin-bottom:8px;
 }
 
 .serial{
@@ -87,25 +90,26 @@ body{
 }
 
 .url-note{
-    width:60%;
+    width:62%;
     margin:0 auto 25px;
-    padding:15px;
-    text-align:center;
-    border-radius:8px;
-    border:1px solid #d7d7d7;
     background:#fafafa;
+    border:1px solid #d7d7d7;
+    border-radius:8px;
+    padding:16px;
+    text-align:center;
     font-size:14px;
+    color:#444;
 }
 
 .footer{
     background:#f3f3f3;
     text-align:center;
-    padding:22px;
+    padding:18px 10px;
     color:#666;
 }
 
 .footer p{
-    margin-bottom:8px;
+    margin:4px 0;
 }
 
 .footer a{
@@ -113,49 +117,80 @@ body{
     text-decoration:none;
     font-weight:bold;
 }
-</style>
 
+@media (max-width:600px){
+
+    .header h1{
+        font-size:34px;
+    }
+
+    .header p{
+        font-size:16px;
+    }
+
+    .image-section img{
+        width:320px;
+    }
+
+    .url-note{
+        width:90%;
+    }
+
+}
+
+</style>
 </head>
+
 <body>
 
 <div class="container">
 
-<div class="header">
-<h1>As Unique As You Are</h1>
+    <div class="header">
 
-<p>
-Welcome to the Lattafa community,<br>
-Dubai’s leading premium luxury perfumery.
-</p>
-</div>
+        <h1>As Unique As You Are</h1>
 
-<div class="image-section">
-<img src="LattafaLabel.webp" alt="Authenticity Animation">
-</div>
+        <p>
+            Welcome to the Lattafa community,<br>
+            Dubai’s leading premium luxury perfumery.
+        </p>
 
-<div class="success-box">
+    </div>
 
-<h2>✅ This Product is Authentic.</h2>
+    <div class="image-section">
 
-<div class="scan-count">
-Scan Count: 4 (Safe)
-</div>
+        <img src="LattafaLabel.webp" alt="Authenticity Animation">
 
-<div class="serial">
-Serial Number: <strong>BK1669693</strong>
-</div>
+    </div>
 
-</div>
+    <div class="success-box">
 
-<div class="url-note">
-Please Verify URL. It should be :
-<strong>verify.lattafa.com</strong>
-</div>
+        <h2>✅ This Product is Authentic.</h2>
 
-<div class="footer">
-<p>Find out more about authenticity</p>
-<p>Questions? <a href="#">Contact Us</a></p>
-</div>
+        <div class="scan-count">
+            Scan Count: 4 (Safe)
+        </div>
+
+        <div class="serial">
+            Serial Number: <strong>BK1669693</strong>
+        </div>
+
+    </div>
+
+    <div class="url-note">
+        Please Verify URL. It should be :
+        <strong>verify.lattafa.com</strong>
+    </div>
+
+    <div class="footer">
+
+        <p>Find out more about authenticity</p>
+
+        <p>
+            Questions?
+            <a href="#">Contact Us</a>
+        </p>
+
+    </div>
 
 </div>
 
